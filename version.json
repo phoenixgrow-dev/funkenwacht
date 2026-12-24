@@ -1,12 +1,13 @@
 {
- "code": 3,
- "name": "1.2.0",
+ "code": 4,
+ "name": "1.2.1",
  "prot": 6,
  "mb": 5,
  "neu": [
-  "Erste Fassung für Freunde",
-  "Vier Kapitel mit sechs Klassen, auch auf See mit eigenem Schiff",
-  "Allein oder zusammen im selben WLAN",
-  "Spielstand lässt sich sichern"
+  "In Dungeons mit Geheimwand wird man nicht mehr zurückversetzt",
+  "Das Handy bleibt kühler, neu im Menü: Akku schonen",
+  "Schläge und Schüsse neu bewegt",
+  "Rund um die Dörfer ist Ruhe vor Gegnern",
+  "Der Beuteatlas zeigt alle 64 Bosse"
  ]
 }

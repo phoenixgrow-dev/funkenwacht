@@ -4,14 +4,15 @@
 
 Rollenspiel für Android, allein oder zu viert im selben WLAN. Mit dabei: das Restaurant-Spiel „Teig & Taler“. Ohne Werbung, ohne Käufe, ohne Konto.
 
-**[Version 1.2.0 herunterladen (5 MB)](https://github.com/phoenixgrow-dev/funkenwacht/raw/main/Funkenwacht.apk)**
+**[Version 1.2.1 herunterladen (5 MB)](https://github.com/phoenixgrow-dev/funkenwacht/raw/main/Funkenwacht.apk)**
 
-## Neu in 1.2.0
+## Neu in 1.2.1
 
-- Erste Fassung für Freunde
-- Vier Kapitel mit sechs Klassen, auch auf See mit eigenem Schiff
-- Allein oder zusammen im selben WLAN
-- Spielstand lässt sich sichern
+- In Dungeons mit Geheimwand wird man nicht mehr zurückversetzt
+- Das Handy bleibt kühler, neu im Menü: Akku schonen
+- Schläge und Schüsse neu bewegt
+- Rund um die Dörfer ist Ruhe vor Gegnern
+- Der Beuteatlas zeigt alle 64 Bosse
 
 ## Installieren
 
